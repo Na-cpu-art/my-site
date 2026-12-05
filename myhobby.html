@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CC web</title>
    <style>
     * { box-sizing: border-box; }
@@ -25,13 +26,11 @@
     }
     h1, h2 { color: var(--accent); }
      
-     .cards{
-      display: flex;
-      gap: 12px;
-      overflow-x: auto;
-      flex-wrap: nowrapว
- 
-     }
+   .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
      
     .card {
       background: var(--surface);
@@ -46,15 +45,61 @@
       height: auto;
       border-radius: 12px;
     }
+         nav {
+           margin-top: 12px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--accent);
+      padding: 6px 14px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: var(--accent);
+      color: var(--surface);
+    }
+       @media (max-width: 600px) {
+      .cards { grid-template-columns: 1fr; }
+      nav { flex-direction: column; }
+    }
+ .btn {
+      background: var(--accent);
+      color: var(--surface);
+      border: 0;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font: inherit;
+      cursor: pointer;
+    }
+         .active {
+           border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+    }
+      .hidden { display: none; }
+        body.dark {
+      --bg: #1c1917;
+      --surface: #292524;
+      --ink: #f5f5f4;
+      --accent: #fb923c;
+    }
+      #bmi label { display: block; margin: 8px 0; }
+    #bmi input { font: inherit; padding: 6px 10px; width: 120px; }
   </style>
 </head>
 <body>
  <header>
     <h1>My hobbies</h1>
     <p>to know CC you have to know about her hobbies first.</p>
+       <button id="themeBtn" class="btn">สลับโหมดสี</button>
     <nav>
       <a href="#introduction">introduction</a>
       <a href="#lists">lists</a>
+       <a href="#bmi">BMI</a>
       <a href="#shuffle">shuffle</a>
       <a href="#Q&A">Q&A</a>
     </nav>
@@ -103,6 +148,18 @@
       
     <section id="Q&A">
       <h2>question about CC</h2>
+       <h3>ต้องเข้ายิมไหม?</h3>
+      <button id="faqBtn" class="btn" aria-expanded="false">ดูคำตอบ</button>
+      <p id="faqAnswer" class="hidden">ไม่รู้</p>
+      
+        <section id="bmi">
+      <h2>คำนวณ BMI</h2>
+      <p>กรอกน้ำหนักและส่วนสูง แล้วกดปุ่ม</p>
+      <label>น้ำหนัก (กิโลกรัม) <input id="weight" type="number" placeholder="เช่น 50"></label>
+      <label>ส่วนสูง (เซนติเมตร) <input id="height" type="number" placeholder="เช่น 160"></label>
+      <button id="bmiBtn" class="btn">คำนวณ</button>
+      <p id="bmiResult"></p>
+    </section>
     </section>
       
       
@@ -111,7 +168,32 @@
      <footer>
     <p>made by Chayada Mathong 4/5 no.1</p>
   </footer>
+   <script>
+    const faqBtn = document.querySelector("#faqBtn");
+    const faqAnswer = document.querySelector("#faqAnswer");
+    faqBtn.addEventListener("click", function () {
+      faqAnswer.classList.toggle("hidden");
+      faqBtn.classList.toggle("active");
+    });
+      const themeBtn = document.querySelector("#themeBtn");
+    themeBtn.addEventListener("click", function () {
+      document.body.classList.toggle("dark");
+    });
+      const bmiBtn = document.querySelector("#bmiBtn");
+    const weightInput = document.querySelector("#weight");
+    const heightInput = document.querySelector("#height");
+    const bmiResult = document.querySelector("#bmiResult");
+    bmiBtn.addEventListener("click", function () {
+      const weight = Number(weightInput.value);
+      const height = Number(heightInput.value) / 100;
+      const bmi = weight / (height * height);
+      bmiResult.textContent = "BMI ของคุณคือ " + bmi.toFixed(1);
+    });
+  </script>
       
       
+</body>
+</html>
+
 </body>
 </html>
