@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All of This Just to Be Loved — Poetry</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=Noto+Sans+Thai:wght@300;400;500&display=swap');
+
+    :root {
+      --bg-color: #f7f3ee;
+      --paper-color: #fffdfa;
+      --text-main: #2b2623;
+      --text-muted: #7a7069;
+      --accent: #8c3b3b;
+      --border-soft: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+      line-height: 1.7;
+      padding: 48px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .poetry-container {
+      background-color: var(--paper-color);
+      max-width: 680px;
+      width: 100%;
+      padding: 40px 48px 56px 48px;
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 36px rgba(43, 38, 35, 0.06);
+    }
+
+    .top-bar {
+      margin-bottom: 24px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border-soft);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #f2ece4;
+      color: var(--text-main);
+      border-color: #cfc4b6;
+    }
+
+    .poem-header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .poem-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.01em;
+      margin-bottom: 8px;
+    }
+
+    .poem-date {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .poem-body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.18rem, 2.4vw, 1.32rem);
+      line-height: 1.85;
+      color: var(--text-main);
+      margin-bottom: 44px;
+    }
+
+    .stanza {
+      margin-bottom: 24px;
+    }
+
+    .stanza:last-child {
+      margin-bottom: 0;
+    }
+
+    .poem-quote {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .meaning-box {
+      background-color: #fbf8f4;
+      border-left: 3px solid var(--accent);
+      padding: 22px 24px;
+      border-radius: 0 12px 12px 0;
+    }
+
+    .meaning-box h2 {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    .meaning-box p {
+      font-size: 0.95rem;
+      color: #4a433e;
+      line-height: 1.75;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      .poetry-container {
+        padding: 28px 22px 36px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="poetry-container">
+    <div class="top-bar">
+      <!-- เปลี่ยน href="./page2.html" เป็นไฟล์ที่ต้องการให้กลับไปกรณีไม่มีประวัติหน้าก่อนหน้า -->
+      <a href="./page2.html" id="backBtn" class="back-btn" aria-label="Go back">
+        <span>←</span>
+        <span>Back</span>
+      </a>
+    </div>
+
+   <header class="poem-header">
+      <h1 class="poem-title">C.08</h1>
+      <p class="poem-date">Written on June 14, 2026 by CC</p>
+    </header>
+
+    <article class="poem-body">
+      <div class="stanza">
+        Thin razor blade sliding on my skin,<br>
+        feels like a pin<br>
+        plucking out of mine,<br>
+        slitting that sac contained within me,<br>
+        the hatred in disguise, to set me free.
+      </div>
+
+      <div class="stanza">
+        Medial canthus, shut you down, stop crying.<br>
+        It’s pouring down my greasy nose, covering my cheek.<br>
+        Such a lonely dusk—me and an ache,<br>
+        a mixed red thing with briny aqua.
+      </div>
+
+      <div class="stanza">
+        If an angel could hear the sound of rubbers,<br>
+        would he know it’s not worship?<br>
+        A leak from my lip, an unshaped, disgusting rims,<br>
+        with the undeniable sound of pain.
+      </div>
+
+      <div class="stanza">
+        It is rubbers—<br>
+        rubbers for my overbite,<br>
+        rubbers for my poor soul.
+      </div>
+
+      <div class="stanza">
+        till then i could finally look into your mind-<br>
+        is it dark brown or green ocean eyes<br>
+        i shouldn’t have done this<br>
+        <span class="poem-quote">“all of this just to be loved”</span>
+      </div>
+    </article>
+
+    <section class="meaning-box">
+      <h2>ความหมายของบทกลอน (Meaning)</h2>
+      <p>
+        "This section is about trying to change one's appearance—even at the cost of pain and loneliness—with the goal of looking better so they can finally have the courage to talk to her, or out of the belief that you have to be good-looking to be loved. In the story, cutting the medial canthus is done to get a sharper shape ('hunter eyes'), influenced by the lookmaxxing / blackpill community. The 'rubbers' refer to orthodontic elastics used to look more attractive. In the end, with 'all of this just to be loved,' the protagonist stops to wonder whether they really had to go this far just to be loved."
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const backBtn = document.getElementById("backBtn");
+    if (backBtn) {
+      backBtn.addEventListener("click", function (event) {
+        if (window.history.length > 1) {
+          event.preventDefault();
+          window.history.back();
+        }
+      });
+    }
+  </script>
+</body>
+</html>

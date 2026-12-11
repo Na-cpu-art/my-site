@@ -1,0 +1,496 @@
+:root {
+      --main: #fdf0d5;
+      --secondary: #780000;
+      --third: #c1121f;
+      --fourth: #003049;
+      --fifth: #669bbc;
+}
+
+body {
+    background-color: var(--main);
+}
+.body h1 {
+    font-family: 'Bitcount Grid Double', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+}
+
+.aboutinfo {
+    font-family:  'Inter' , sans-serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    color: lab(40.43% 6.57 12.04);
+    text-align: left;
+    margin-bottom: 50px;
+}
+.aboutinfo h2{
+  font-family: 'GEO';
+  color:#669bbc;
+}
+
+.bigcontainer2{
+    padding: 20px;
+}
+
+.meme{
+  width: 100%;
+  gap: 0px;
+  display: flex;
+  perspective: 500px;
+  position: relative;
+  left: 50px;
+}
+#chud{
+  max-width: 200px;
+}
+#notchud{
+  position: absolute;
+  left: 50px;
+  max-height: 200px;
+}
+#kitten{
+  transform: translateZ(100px);
+  max-width: 200px;
+  position: absolute;
+  left: 100px;
+
+}
+
+/* page 1 */
+
+   .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+     
+    .card {
+      background: var(--surface);
+      padding: 14px;
+      border: 1px solid #e7dccd;
+      border-radius: 12px;
+      margin: 16px 0px;
+      max-width: 500px;
+    }
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f9f6f4;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 20px 20px;
+}
+
+.bigcontainer2 {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.bigcontainer2 h1 {
+  font-family: 'Bitcount Grid Double', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 3.75rem;
+  font-weight: 400;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.bigcontainer2  p {
+  text-align: center;
+  color: #8b7164;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 2px;
+  padding: 28px 24px;
+  border: 1px solid #977061;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+   transform: scale(1.06);
+  box-shadow: 0 12px 28px rgba(92, 70, 50, 0.12);
+  border: 1.5px solid #462f26;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 12px;
+  text-transform: capitalize;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 35px;
+  flex-grow: 1;
+}
+
+.btnmore1,.btnmore2 {
+  align-self: flex-start;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 2px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  position: absolute;
+  transform: translateY(125px);
+}
+
+.btnmore1 {
+  background-color: var(--third);
+  border: 2px solid var(--secondary);
+}
+.btnmore2 {
+  background-color: var(--fifth);
+  border: 2px solid var(--fourth);
+}
+
+.btnmore:hover {
+  background-color: #4338ca;
+}
+
+.btnmore:active {
+  transform: scale(0.97);
+}
+
+.moreinfo1 {
+  max-height: 200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+  overflow-y: auto;
+}
+.btnmore1.active {
+  background-color: var(--secondary);
+}
+.btnmore2.active {
+  background-color: var(--fourth);
+}
+.hidden { display: none; }
+
+.image1 {
+  width: 100%;
+  aspect-ratio: 3 / 3; /* ล็อกสัดส่วนให้ทุกใบสูง-กว้างเท่ากันเป๊ะ */
+  object-fit: cover; /* ครอบรูปให้เต็มกรอบโดยไม่ยืดหรือบีบสัดส่วน */
+  border-radius: 8px;
+  display: block;
+  border: 1px solid hsl(34, 89%, 11%);
+}
+
+/* ถ้าอยากให้ในจอมือถือเล็กมากเรียงแถวละ 1 รูป */
+@media (max-width: 420px) {
+  .moreinfo1 {
+    gap: 8px;
+  }
+}
+.moreinfo2 {
+  max-height: 200px;
+  margin-top: 20px;
+}
+.moreinfo2 p {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+.moreinfo2 a {
+  color: var(--fifth);
+  text-decoration: underline;
+}
+.moreinfo2 a:hover {
+  color: var(--third);
+  text-decoration: underline;
+}
+#poemnote {
+  max-width: 640px;
+  padding: 1.25rem 1.5rem;
+  font-style: italic;
+  font-size: 0.7rem;
+}
+
+.albumreview {
+display: flex;
+}
+
+.everythingalbum{
+  margin-top: 30px;
+  overflow-y: auto;
+  max-height: 190px;
+}
+
+.albumreviewname{
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #1e293b;
+  max-width: 200px;
+}
+.albumreviewtext{
+  max-height: 100px;
+  font-size: 0.9rem;
+  color: #1e293b;
+  max-width: 600px;
+}
+/*page2*/
+
+.mid-char{
+  position: absolute;
+  background-color: white;
+  width: 50%;
+  height: 500px;
+  top:0px;
+  left: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+#minichar{
+  position: relative;
+  top: -16px;
+  max-height: 400px;
+}
+
+
+.lefttab{
+  position: absolute;
+  background-color: #B1CAD9;
+  width: 35%;
+  height: 500px;
+  top: 0px;
+  left: 0%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.lefttab h2{
+  font-size: 2.4rem;
+  position: absolute;
+  left: 5%;
+  width: 200px;
+  font-family: "Bitcount Grid Double";
+  font-weight: 500;
+}
+.lefttab h2::after{
+  content: '';
+  background-color: #003049;
+  height: 3px;
+  width: 200px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.lefttab p2{
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 500;
+  position: absolute;
+  top:40%;
+  left: 6%;
+  font-size: 1.5rem;
+  padding: 7px 10px;
+  background-color: #003049;
+  border-radius: 20px;
+  color: white;
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+}
+#shuffle{
+  position: absolute;
+  top: 60%;
+  left: 6%;
+  font-size: 2.2rem;
+  padding: 10px 30px;
+  border-radius: 99px;
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+}
+.album {
+  position: absolute;
+  width: 140px;
+  height: auto;
+  z-index: 9999;
+  left: 300px;
+  border: 1.6px solid black;
+}
+
+#secound{
+  top: 250px;
+}
+#firstp{
+  left: 300px;
+  top: 160px;
+  z-index: 9999;
+  position: absolute;
+
+}
+#secoundp{
+  left: 300px;
+  top: 340px;
+  z-index: 9999;
+  position: absolute;
+  transform: translateY(50px);
+}
+.righttab{
+  position: absolute;
+  background-color: #B1CAD9;
+  width: 25%;
+  height: 500px;
+  top: 0px;
+  right: 0%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+#choice{
+  font-family: "GEO";
+ border: 1px solid black;
+}
+.choiceRarity{
+  border: 1px solid hsl(216, 11%, 52%);
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+.choiceRarity:hover{
+  background-color: hwb(220 81% 15%);
+}
+#Rarity{
+  z-index: 10000;
+  margin-top: 30px;
+  font-family: "GEO";
+  font-size: 2rem;
+}
+#legendary{
+  margin-top: 60px;
+}
+
+#choice #legendary,
+#choice #epic,
+#choice #rare,
+#choice #uncommon,
+#choice #common {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#choice #legendary::before,
+#choice #epic::before,
+#choice #rare::before,
+#choice #uncommon::before,
+#choice #common::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--dot-color, #94a3b8);
+}
+
+#choice #legendary {
+  --dot-color: #f59e0b; /* ทอง/ส้ม */
+}
+
+#choice #epic {
+  --dot-color: #a855f7; /* ม่วง */
+}
+
+#choice #rare {
+  --dot-color: #3b82f6; /* น้ำเงิน */
+}
+
+#choice #uncommon {
+  --dot-color: hsl(142, 37%, 58%); /* เขียว */
+}
+
+#choice #common {
+  --dot-color: #94a3b8; /* เทา */
+}
+#choice{
+  position: absolute;
+  background-color: white;
+  width: 80%;
+  height: 400px;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.rarity {
+  position:relative;
+  top:-20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.rarity::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--rarity-color, #94a3b8);
+}
+.rarity.common::before {
+  background-color: var(--rarity-color, #94a3b8);
+}
+.rarity.uncommon::before {
+  background-color: var(--rarity-color, hsl(142, 37%, 58%));
+}
+.rarity.rare::before {
+  background-color: var(--rarity-color,#3b82f6);
+}
+.rarity.epic::before {
+  background-color: var(--rarity-color,#a855f7);
+}
+.rarity.legendary::before {
+  background-color: var(--rarity-color,#f59e0b);
+}
+
+.mid-char h1{
+  color: black;
+  position: relative;
+  z-index: 10000;
+  font-family: "GEO";
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All of This Just to Be Loved — Poetry</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=Noto+Sans+Thai:wght@300;400;500&display=swap');
+
+    :root {
+      --bg-color: #f7f3ee;
+      --paper-color: #fffdfa;
+      --text-main: #2b2623;
+      --text-muted: #7a7069;
+      --accent: #8c3b3b;
+      --border-soft: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+      line-height: 1.7;
+      padding: 48px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .poetry-container {
+      background-color: var(--paper-color);
+      max-width: 680px;
+      width: 100%;
+      padding: 40px 48px 56px 48px;
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 36px rgba(43, 38, 35, 0.06);
+    }
+
+    .top-bar {
+      margin-bottom: 24px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border-soft);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #f2ece4;
+      color: var(--text-main);
+      border-color: #cfc4b6;
+    }
+
+    .poem-header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .poem-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.01em;
+      margin-bottom: 8px;
+    }
+
+    .poem-date {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .poem-body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.18rem, 2.4vw, 1.32rem);
+      line-height: 1.85;
+      color: var(--text-main);
+      margin-bottom: 44px;
+    }
+
+    .stanza {
+      margin-bottom: 24px;
+    }
+
+    .stanza:last-child {
+      margin-bottom: 0;
+    }
+
+    .poem-quote {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .meaning-box {
+      background-color: #fbf8f4;
+      border-left: 3px solid var(--accent);
+      padding: 22px 24px;
+      border-radius: 0 12px 12px 0;
+    }
+
+    .meaning-box h2 {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    .meaning-box p {
+      font-size: 0.95rem;
+      color: #4a433e;
+      line-height: 1.75;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      .poetry-container {
+        padding: 28px 22px 36px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="poetry-container">
+    <div class="top-bar">
+      <!-- เปลี่ยน href="./page2.html" เป็นไฟล์ที่ต้องการให้กลับไปกรณีไม่มีประวัติหน้าก่อนหน้า -->
+      <a href="./page2.html" id="backBtn" class="back-btn" aria-label="Go back">
+        <span>←</span>
+        <span>Back</span>
+      </a>
+    </div>
+
+    <header class="poem-header">
+      <h1 class="poem-title">C.02</h1>
+      <p class="poem-date">Written on December 13, 2025 by CC</p>
+    </header>
+
+    <article class="poem-body">
+      <div class="stanza">
+        Just a boring night,like a casual day<br>
+        I hope for my better self, but now i just stay<br>
+        I always feel like something is missing
+        Is it lack of love or stage of bliss
+      </div>
+
+      <div class="stanza">
+            In that simulation, a happiness machine<br>
+            exploring so far, it feels too real<br>
+            affection i feel happens only on the screen<br>
+            I try so many things, but I don't truly feel
+        </div>
+        <div class="stanza">
+        Something it is called addiction<br>
+        Always remind myself, it’s just a fiction<br>
+        regret and shame, hate what i am<br>
+       Someday I will leave this damn program.
+      </div>
+    </article>
+
+    <section class="meaning-box">
+      <h2>ความหมายของบทกลอน (Meaning)</h2>
+      <p>
+        "This section is about screen and online addiction. It lets us try or be anything we want, which feels good, but in reality we get nothing out of it. We start to hate ourselves because we can't stop being addicted to it."
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const backBtn = document.getElementById("backBtn");
+    if (backBtn) {
+      backBtn.addEventListener("click", function (event) {
+        if (window.history.length > 1) {
+          event.preventDefault();
+          window.history.back();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
